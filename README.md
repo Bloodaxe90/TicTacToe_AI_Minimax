@@ -1,5 +1,7 @@
 <h1 align="center">TicTacToe with MINIMAX</h1>
 
+> **Hand-coded:** I built this project without any AI-generated code.
+
 <h2>Description:</h2>
 <p>
 This project was the first I made after becoming interested in AI. It is a direct evolution of https://github.com/Bloodaxe90/TicTacToe_FX and, like that project, was also made using
